@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Demo - Background, Text, Font, Box Model</title>
+
+  <style>
+    /* ===== BODY BACKGROUND ===== */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+
+      /* Background */
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ===== MAIN BOX (BOX MODEL) ===== */
+    .card {
+      width: 420px;
+
+      /* Box model */
+      margin: 20px;
+      padding: 25px;
+
+      border: 3px solid white;
+      outline: 2px dashed #ffdd57;
+      outline-offset: 6px;
+
+      border-radius: 15px;
+      box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+    }
+
+    /* ===== TEXT + FONT ===== */
+    h1 {
+      margin: 0 0 10px 0;
+
+      /* Font */
+      font-family: "Georgia", serif;
+      font-size: 30px;
+      font-weight: bold;
+      font-style: italic;
+
+      /* Text */
+      text-align: center;
+      color: white;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    p {
+      margin: 0 0 15px 0;
+
+      /* Font */
+      font-size: 16px;
+      font-weight: 500;
+
+      /* Text */
+      color: #f1f1f1;
+      line-height: 1.7;
+      word-spacing: 2px;
+      text-align: justify;
+    }
+
+    /* ===== BUTTON WITH BOX MODEL ===== */
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+
+      padding: 12px 0;
+      margin-top: 10px;
+
+      border: none;
+      border-radius: 10px;
+
+      background-color: #ffdd57;
+      color: #000;
+
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 1px;
+
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ffc107;
+      box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.3);
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Tanisha Chandravanshi</h1>
+    <p>
+      This page is related to tanisha chadravanshi.She is a good girl .this she is me and i am student of
+       MCA(Data science). some time i hate HTML but not any option ...
+      i have to study it but i don't want tooo.
+    </p>
+
+    <button class="btn">Click Me</button>
+  </div>
+
+</body>
+</html>
